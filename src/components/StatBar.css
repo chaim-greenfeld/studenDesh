@@ -1,0 +1,22 @@
+
+
+
+
+
+.stat {
+    border-radius: 25px;
+    padding: 25px 0;
+    background-color: #fff;
+}
+
+.stat-number {
+    display: block;
+    margin-bottom: 6px;
+    color: rgb(39, 51, 224);
+    font-size: 30px;
+}
+
+.stat-label {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgba(0, 0, 0, 0.466);
+}

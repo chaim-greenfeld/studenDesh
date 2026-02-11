@@ -1,0 +1,20 @@
+#root {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+}
+
+.stat-bar {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 25px;
+}
+
+.main-students-cards {
+  padding: 1.5rem 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto;
+  gap: 20px;
+}

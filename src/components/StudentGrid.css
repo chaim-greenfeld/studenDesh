@@ -1,0 +1,77 @@
+
+
+.card-student {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.student-header {
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 0.5px solid rgba(0, 0, 0, 0.11)
+    
+}
+.online{
+    color: rgb(12, 82, 3);
+    background-color: rgba(30, 255, 0, 0.226);
+    border: none;
+    border-radius: 15px;
+    padding: 6px 18px;
+    margin: 1px;
+}
+.offline{
+    background-color:rgba(0, 0, 0, 0.158);
+    color: rgba(0, 0, 0, 0.521);
+    border: none;
+    border-radius: 15px;
+    padding: 6px 18px;
+    margin: 1px;
+}
+
+.student-details {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 0.5px solid rgba(0, 0, 0, 0.11)
+}
+.pass{
+    color: rgb(12, 82, 3);
+    background-color: rgba(30, 255, 0, 0.226);
+    border: none;
+    border-radius: 5px;
+    padding: 4px;
+    margin: 1px;
+    font-size: 12px;
+}
+.fail{
+    color: rgba(255, 0, 0, 0.562);
+    background-color: rgba(255, 0, 0, 0.137);
+    border: none;
+    border-radius: 5px;
+    padding: 4px;
+    margin: 1px;
+    font-size: 12px;
+
+}
+
+.Honor {
+    color: rgb(247, 152, 28);
+}
+
+.subject-list {
+    padding: 10px;
+    text-align: left;
+}
+
+
+.Subjects-word{color:  rgba(0, 0, 0, 0.527);}
+
+.subject-span{
+    color: blue;
+    background-color: rgba(0, 0, 255, 0.103);
+    border-radius: 5px;
+    padding: 3px;
+    margin: 1px;
+}
